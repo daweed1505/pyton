@@ -1,0 +1,32 @@
+import random
+
+     
+
+ab = int(input("Ile ludzi:"))
+
+group = []
+
+for _ in range(ab):
+    group.append(random.randint(155, 200))
+
+#group = list((202,170,200,165,162,161,172,178,201,155,152,166,167,168))
+
+
+
+
+t = 0.00
+
+print(len(group))
+
+for i in range(len(group)):
+        print(group)
+        t += 0.01
+        group.remove(max(group))
+        
+
+c = 100
+b = t*c
+a = round(b)
+
+print(t,'s',a/c,'input:', ab)
+
